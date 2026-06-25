@@ -1,0 +1,16 @@
+{
+  "name": "pokemon-project",
+  "version": "1.0.0",
+  "description": "Local host pokemon cards",
+  "license": "ISC",
+  "author": "Yashas HK",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodeman": "^1.1.2"
+  }
+}
